@@ -1,0 +1,355 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family:Arial,sans-serif;
+    margin:0;
+    background-color: #eaf8ff;
+    color:#123;
+}
+h1{
+    text-align: center;
+    padding: 20px;
+}
+
+ nav h2{
+    text-align: center;
+    margin: 0;
+    color: #0077b6;
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 50px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1) ;
+    position: sticky;
+top: 0;
+z-index: 1000;
+}
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #123;
+    margin-left: 25px;
+}
+nav a :hover{
+    color:blue;
+}
+button{
+    background-color: #0077b6;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius: 6px ;
+    font-size: 16px;
+    cursor: pointer;
+    width:220px;
+    height:60px;
+}
+button a:hover{
+    background-color: #005f8f;
+}
+.class-card{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding:20px;
+    margin:15px;
+    background-color:white;
+    box-shadow: 0 4px rgba(0,0,0,0.1);
+    transform: translateY(-30px);
+    transition:0.3s;
+}
+.class-card:hover {
+    transform:translateY(-8px) scale(1.03);
+}
+.classes-grid{
+    padding:20px 50px;
+    gap: 20px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    max-width:1000px;
+    margin: auto;
+}
+.class-card h3{
+    color:#0077b6;
+    font-size: 22px;
+}
+.class-card{
+    color:#555;
+    line-height: 1.6;
+}
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background-image:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("swimming pool.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+.hero h1{
+    font-size:48px;
+    margin: 0;
+    color:#f7f9fb;
+}
+.hero p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+.coach-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 50px;
+    gap: 20px;
+}
+.coach-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1)
+}
+.coach-card h3{
+    color: #0077b6;
+}
+.coach-card p{
+    color:#555
+    line-height 1.5;
+}
+.batch-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 50px;
+    gap: 20px;
+}
+.batch-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1)
+}
+.batch-card h3{
+    color: #0077b6;
+}
+.batch-card p{
+    color:#555
+}
+.registration-form{
+ background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto ;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1)
+}
+.registration-form input,
+.registration-form select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+    margin-top: 5px ;
+    font-size: 16px;
+}
+.registration-form label{
+    font-weight: bold;
+    color: #123;
+}
+.contact-section{
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+}
+.contact-section p{
+    color: #555;
+    font-size: 16px;
+}
+.footer{
+    text-align: center;
+    background-color: #023e8a;
+    padding: 25px;
+    color: white;
+}
+.footer p{
+    margin: 5px;
+}
+#message{
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #d9f3ff;
+    color: #023e8a;
+    border-radius: 8px;
+    font-weight: bold;
+}
+ @media (max-width:768px){
+    nav{
+        flex-direction: column;
+        gap: 15px;
+        padding:15px 50px;
+    }
+    nav a{
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+        .classes-grid,
+        .coach-grid,
+        .batch-card{
+            grid-template-columns:1fr;
+            padding:20px;
+        }
+    .hero h1{
+        font-size: 36px;
+    }
+    .registration-form{
+        margin: 20px;
+    }
+    
+}
+
+body.dark-mode{
+    background: color #121212;
+    color:white;
+}
+body.dark-mode nav{
+    background-color:#1e1e1e;}
+body.dark-mode nav {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .hero {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .class-card,
+body.dark-mode .coach-card,
+body.dark-mode .batch-card,
+body.dark-mode .registration-form {
+    background-color: #222;
+}
+
+body.dark-mode .contact-section {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .class-card p,
+body.dark-mode .coach-card p,
+body.dark-mode .batch-card p,
+body.dark-mode .contact-section p {
+    color: #ccc;
+}
+
+body.dark-mode nav a {
+    color: white;
+}
+
+body.dark-mode .registration-form label {
+    color: white;
+}
+.coach-card img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:50%;
+}
+.class-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.review-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 50px;
+    gap: 20px;
+}
+.review-card{
+    background-color: white;
+    padding: 25x;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1)
+}
+.review-card h3{
+    margin-top: 0;
+}
+.review-card p{
+    color:#555;
+    line-height: 1.5;
+}
+.review-card strong{
+    color:#0077b6;
+}
+.coach-card,
+.batch-card,
+.review-card {
+    transition: 0.3s;
+}
+.coach-card:hover,
+.batch-card:hover,
+.review-card:hover {
+    transform: translateY(-8px);
+}
+body.dark-mode h2 {
+    color: #000708;
+}
+body.dark-mode nav h2 {
+    color: #48cae4;
+}
+section {
+    scroll-margin-top: 100px;
+}
+/* ===== MARQUEE ===== */
+
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    background: #0077b6;
+    color: white;
+    padding: 11px 0;
+    white-space: nowrap;
+}
+
+.marquee-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+    animation: marquee 22s linear infinite;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Dark mode */
+body.dark-mode .marquee {
+    background: #023e5a;
+    color: #caf0f8;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .marquee-content {
+        font-size: 12px;
+        gap: 22px;
+        animation-duration: 18s;
+    }
+}
