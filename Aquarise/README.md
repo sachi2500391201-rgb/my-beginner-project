@@ -1,6 +1,7 @@
-AQUArise
+AQUARISE
 
-A brief description of what your HTML project does and why you built it.
+Its a beginner project if u want to learn web development (frontend work)
+Its uses HTML,CSS,Javascript and very easy to understand and link them all.
 
 Features
 - Responsive layout
